@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Phones - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-store"></i>
+                <span>TechStore</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Categories <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="category-electronics.html"><i class="fas fa-laptop"></i> Electronics</a>
+                        <a href="category-mobile.html" class="active"><i class="fas fa-mobile-alt"></i> Mobile</a>
+                        <a href="#"><i class="fas fa-headphones"></i> Accessories</a>
+                    </div>
+                </li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="auth.html" class="nav-link-btn" id="user-btn">
+                    <i class="fas fa-user"></i>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu">
+            <a href="index.html">Home</a>
+            <a href="category-electronics.html">Electronics</a>
+            <a href="category-mobile.html">Mobile</a>
+            <a href="#">Accessories</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- CATEGORY BANNER -->
+    <section class="category-banner">
+        <!-- CATEGORY BANNER IMAGE
+             Image Type: Wide banner (16:9)
+             Suggested: Collection of mobile phones
+             Size: 1920x600
+        -->
+        <div class="category-banner-content">
+            <h1><i class="fas fa-mobile-alt"></i> Mobile Phones</h1>
+            <p>Discover the latest smartphones from top brands</p>
+        </div>
+    </section>
+
+    <!-- MOBILE PRODUCTS -->
+    <section class="products category-products">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="section-title">All Mobile Phones</h2>
+                <div class="filter-sort">
+                    <select class="sort-select">
+                        <option>Sort by: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest First</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1: iPhone 15 Pro -->
+                <div class="product-card" data-id="1" data-name="iPhone 15 Pro" data-price="999">
+                    <!-- PRODUCT IMAGE: iPhone 15 Pro, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPhone 15 Pro</h3>
+                        <p class="price">$999</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(1, 'iPhone 15 Pro', 999)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(1, 'iPhone 15 Pro', 999)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: Samsung Galaxy S24 -->
+                <div class="product-card" data-id="3" data-name="Samsung Galaxy S24" data-price="899">
+                    <!-- PRODUCT IMAGE: Samsung Galaxy S24, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Samsung Galaxy S24</h3>
+                        <p class="price">$899</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(3, 'Samsung Galaxy S24', 899)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(3, 'Samsung Galaxy S24', 899)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Google Pixel 8 -->
+                <div class="product-card" data-id="7" data-name="Google Pixel 8" data-price="699">
+                    <!-- PRODUCT IMAGE: Google Pixel 8, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Google Pixel 8</h3>
+                        <p class="price">$699</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(7, 'Google Pixel 8', 699)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(7, 'Google Pixel 8', 699)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: OnePlus 12 -->
+                <div class="product-card" data-id="11" data-name="OnePlus 12" data-price="799">
+                    <!-- PRODUCT IMAGE: OnePlus 12, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>OnePlus 12</h3>
+                        <p class="price">$799</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(11, 'OnePlus 12', 799)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(11, 'OnePlus 12', 799)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5: Xiaomi 14 Pro -->
+                <div class="product-card" data-id="12" data-name="Xiaomi 14 Pro" data-price="649">
+                    <!-- PRODUCT IMAGE: Xiaomi 14 Pro, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Xiaomi 14 Pro</h3>
+                        <p class="price">$649</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(12, 'Xiaomi 14 Pro', 649)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(12, 'Xiaomi 14 Pro', 649)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6: iPhone 14 -->
+                <div class="product-card" data-id="13" data-name="iPhone 14" data-price="799">
+                    <!-- PRODUCT IMAGE: iPhone 14, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPhone 14</h3>
+                        <p class="price">$799</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(13, 'iPhone 14', 799)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(13, 'iPhone 14', 799)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7: Samsung Galaxy A54 -->
+                <div class="product-card" data-id="14" data-name="Samsung Galaxy A54" data-price="449">
+                    <!-- PRODUCT IMAGE: Samsung Galaxy A54, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Samsung Galaxy A54</h3>
+                        <p class="price">$449</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(14, 'Samsung Galaxy A54', 449)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(14, 'Samsung Galaxy A54', 449)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8: Nothing Phone 2 -->
+                <div class="product-card" data-id="15" data-name="Nothing Phone 2" data-price="599">
+                    <!-- PRODUCT IMAGE: Nothing Phone 2, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Nothing Phone 2</h3>
+                        <p class="price">$599</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(15, 'Nothing Phone 2', 599)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(15, 'Nothing Phone 2', 599)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>About TechStore</h3>
+                    <p>Your trusted destination for the latest electronics and mobile devices.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="category-mobile.html">Mobile Phones</a></li>
+                        <li><a href="category-electronics.html">Electronics</a></li>
+                        <li><a href="#">Laptops</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@techstore.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, CA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechStore. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

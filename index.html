@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Your Electronics & Mobile Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- LOGO IMAGE
+                 Image Type: Horizontal logo (transparent PNG)
+                 Suggested: Store logo with text
+                 Size: 200x60
+            -->
+            <div class="logo">
+                <i class="fas fa-store"></i>
+                <span>TechStore</span>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Categories <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="category-electronics.html"><i class="fas fa-laptop"></i> Electronics</a>
+                        <a href="category-mobile.html"><i class="fas fa-mobile-alt"></i> Mobile</a>
+                        <a href="#"><i class="fas fa-headphones"></i> Accessories</a>
+                    </div>
+                </li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Cart & Mobile Menu -->
+            <div class="nav-right">
+                <a href="auth.html" class="nav-link-btn" id="user-btn">
+                    <i class="fas fa-user"></i>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu">
+            <a href="index.html">Home</a>
+            <a href="category-electronics.html">Electronics</a>
+            <a href="category-mobile.html">Mobile</a>
+            <a href="#">Accessories</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <!-- HERO BANNER IMAGE
+             Image Type: Wide banner (16:9 or 21:9)
+             Suggested: Electronics/gadgets lifestyle image
+             Size: 1920x800
+        -->
+        <div class="hero-content">
+            <h1>Welcome to TechStore</h1>
+            <p>Discover the Latest Electronics & Mobile Devices</p>
+            <div class="hero-buttons">
+                <a href="#featured" class="btn btn-primary">Shop Now</a>
+                <a href="#categories" class="btn btn-secondary">Explore Categories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <!-- Category Card: Mobile -->
+                <a href="category-mobile.html" class="category-card">
+                    <!-- CATEGORY IMAGE
+                         Image Type: Square banner (1:1)
+                         Suggested: Mobile phones collection
+                         Size: 600x600
+                    -->
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Phones</h3>
+                    <p>Latest smartphones</p>
+                </a>
+
+                <!-- Category Card: Electronics -->
+                <a href="category-electronics.html" class="category-card">
+                    <!-- CATEGORY IMAGE
+                         Image Type: Square banner (1:1)
+                         Suggested: Laptops & electronics
+                         Size: 600x600
+                    -->
+                    <div class="category-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Electronics</h3>
+                    <p>Laptops & gadgets</p>
+                </a>
+
+                <!-- Category Card: Accessories -->
+                <a href="#" class="category-card">
+                    <!-- CATEGORY IMAGE
+                         Image Type: Square banner (1:1)
+                         Suggested: Headphones, cases, chargers
+                         Size: 600x600
+                    -->
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>Accessories</h3>
+                    <p>Enhance your devices</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="products" id="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-id="1" data-name="iPhone 15 Pro" data-price="999" data-category="mobile">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: iPhone 15 Pro
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPhone 15 Pro</h3>
+                        <p class="price">$999</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(1, 'iPhone 15 Pro', 999)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(1, 'iPhone 15 Pro', 999)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-id="2" data-name="MacBook Pro 16" data-price="2499" data-category="electronics">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: MacBook Pro laptop
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>MacBook Pro 16"</h3>
+                        <p class="price">$2499</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(2, 'MacBook Pro 16', 2499)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(2, 'MacBook Pro 16', 2499)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-id="3" data-name="Samsung Galaxy S24" data-price="899" data-category="mobile">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: Samsung Galaxy phone
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Samsung Galaxy S24</h3>
+                        <p class="price">$899</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(3, 'Samsung Galaxy S24', 899)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(3, 'Samsung Galaxy S24', 899)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-id="4" data-name="iPad Pro 12.9" data-price="1199" data-category="electronics">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: iPad tablet
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-tablet-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPad Pro 12.9"</h3>
+                        <p class="price">$1199</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(4, 'iPad Pro 12.9', 1199)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(4, 'iPad Pro 12.9', 1199)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEST SELLING PRODUCTS -->
+    <section class="products bestsellers">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <div class="product-grid">
+                <!-- Product 5 -->
+                <div class="product-card" data-id="5" data-name="AirPods Pro" data-price="249" data-category="accessories">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: AirPods earbuds
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-headphones product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>AirPods Pro</h3>
+                        <p class="price">$249</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(5, 'AirPods Pro', 249)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(5, 'AirPods Pro', 249)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-id="6" data-name="Dell XPS 15" data-price="1799" data-category="electronics">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: Dell laptop
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dell XPS 15</h3>
+                        <p class="price">$1799</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(6, 'Dell XPS 15', 1799)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(6, 'Dell XPS 15', 1799)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-id="7" data-name="Google Pixel 8" data-price="699" data-category="mobile">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: Google Pixel phone
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Google Pixel 8</h3>
+                        <p class="price">$699</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(7, 'Google Pixel 8', 699)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(7, 'Google Pixel 8', 699)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-id="8" data-name="Sony WH-1000XM5" data-price="399" data-category="accessories">
+                    <!-- PRODUCT IMAGE
+                         Image Type: Square product (1:1)
+                         Suggested: Sony headphones
+                         Size: 600x600
+                    -->
+                    <div class="product-image">
+                        <i class="fas fa-headphones product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sony WH-1000XM5</h3>
+                        <p class="price">$399</p>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(8, 'Sony WH-1000XM5', 399)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(8, 'Sony WH-1000XM5', 399)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonial-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <!-- USER IMAGE
+                         Image Type: Circle profile photo
+                         Suggested: Happy customer portrait
+                         Size: 200x200
+                    -->
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <p class="testimonial-text">"Amazing service! Got my iPhone delivered next day. Highly recommended!"</p>
+                    <h4>Sarah Johnson</h4>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <!-- USER IMAGE
+                         Image Type: Circle profile photo
+                         Suggested: Happy customer portrait
+                         Size: 200x200
+                    -->
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <p class="testimonial-text">"Best prices for electronics. Customer support is excellent!"</p>
+                    <h4>Michael Chen</h4>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <!-- USER IMAGE
+                         Image Type: Circle profile photo
+                         Suggested: Happy customer portrait
+                         Size: 200x200
+                    -->
+                    <div class="testimonial-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <p class="testimonial-text">"Bought a laptop last week. Great quality and fast shipping!"</p>
+                    <h4>Emily Rodriguez</h4>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get updates on new products and special offers</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- About Section -->
+                <div class="footer-column">
+                    <h3>About TechStore</h3>
+                    <p>Your trusted destination for the latest electronics and mobile devices. We offer quality products at competitive prices.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="category-mobile.html">Mobile Phones</a></li>
+                        <li><a href="category-electronics.html">Electronics</a></li>
+                        <li><a href="#">Laptops</a></li>
+                        <li><a href="#">Tablets</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@techstore.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Silicon Valley, CA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechStore. All rights reserved. | Designed with <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-store"></i>
+                <span>TechStore</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Categories <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="category-electronics.html" class="active"><i class="fas fa-laptop"></i> Electronics</a>
+                        <a href="category-mobile.html"><i class="fas fa-mobile-alt"></i> Mobile</a>
+                        <a href="#"><i class="fas fa-headphones"></i> Accessories</a>
+                    </div>
+                </li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="auth.html" class="nav-link-btn" id="user-btn">
+                    <i class="fas fa-user"></i>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu">
+            <a href="index.html">Home</a>
+            <a href="category-electronics.html">Electronics</a>
+            <a href="category-mobile.html">Mobile</a>
+            <a href="#">Accessories</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- CATEGORY BANNER -->
+    <section class="category-banner electronics-banner">
+        <!-- BANNER IMAGE: Electronics collection, 1920x600 -->
+        <div class="category-banner-content">
+            <h1><i class="fas fa-laptop"></i> Electronics</h1>
+            <p>Explore laptops, tablets, and more</p>
+        </div>
+    </section>
+
+    <!-- ELECTRONICS PRODUCTS -->
+    <section class="products category-products">
+        <div class="container">
+            <div class="category-header">
+                <h2 class="section-title">All Electronics</h2>
+                <div class="filter-sort">
+                    <select class="sort-select">
+                        <option>Sort by: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Newest First</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1: MacBook Pro -->
+                <div class="product-card" data-id="2" data-name="MacBook Pro 16" data-price="2499">
+                    <!-- PRODUCT IMAGE: MacBook Pro, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>MacBook Pro 16"</h3>
+                        <p class="price">$2499</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(2, 'MacBook Pro 16', 2499)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(2, 'MacBook Pro 16', 2499)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: iPad Pro -->
+                <div class="product-card" data-id="4" data-name="iPad Pro 12.9" data-price="1199">
+                    <!-- PRODUCT IMAGE: iPad Pro, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-tablet-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPad Pro 12.9"</h3>
+                        <p class="price">$1199</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(4, 'iPad Pro 12.9', 1199)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(4, 'iPad Pro 12.9', 1199)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Dell XPS -->
+                <div class="product-card" data-id="6" data-name="Dell XPS 15" data-price="1799">
+                    <!-- PRODUCT IMAGE: Dell XPS, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dell XPS 15</h3>
+                        <p class="price">$1799</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(6, 'Dell XPS 15', 1799)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(6, 'Dell XPS 15', 1799)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: HP Spectre -->
+                <div class="product-card" data-id="16" data-name="HP Spectre x360" data-price="1499">
+                    <!-- PRODUCT IMAGE: HP Spectre, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>HP Spectre x360</h3>
+                        <p class="price">$1499</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(16, 'HP Spectre x360', 1499)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(16, 'HP Spectre x360', 1499)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5: Lenovo ThinkPad -->
+                <div class="product-card" data-id="17" data-name="Lenovo ThinkPad X1" data-price="1899">
+                    <!-- PRODUCT IMAGE: ThinkPad, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lenovo ThinkPad X1</h3>
+                        <p class="price">$1899</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(17, 'Lenovo ThinkPad X1', 1899)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(17, 'Lenovo ThinkPad X1', 1899)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6: Samsung Tablet -->
+                <div class="product-card" data-id="18" data-name="Samsung Galaxy Tab S9" data-price="899">
+                    <!-- PRODUCT IMAGE: Galaxy Tab, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-tablet-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Samsung Galaxy Tab S9</h3>
+                        <p class="price">$899</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(18, 'Samsung Galaxy Tab S9', 899)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(18, 'Samsung Galaxy Tab S9', 899)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7: Microsoft Surface -->
+                <div class="product-card" data-id="19" data-name="Microsoft Surface Pro 9" data-price="1299">
+                    <!-- PRODUCT IMAGE: Surface Pro, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-tablet-alt product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Microsoft Surface Pro 9</h3>
+                        <p class="price">$1299</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(19, 'Microsoft Surface Pro 9', 1299)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(19, 'Microsoft Surface Pro 9', 1299)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8: ASUS ROG -->
+                <div class="product-card" data-id="20" data-name="ASUS ROG Zephyrus" data-price="2299">
+                    <!-- PRODUCT IMAGE: ASUS gaming laptop, 600x600 -->
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-placeholder"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>ASUS ROG Zephyrus</h3>
+                        <p class="price">$2299</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn btn-cart" onclick="addToCart(20, 'ASUS ROG Zephyrus', 2299)">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-buy" onclick="buyNow(20, 'ASUS ROG Zephyrus', 2299)">
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>About TechStore</h3>
+                    <p>Your trusted destination for the latest electronics and mobile devices.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="category-mobile.html">Mobile Phones</a></li>
+                        <li><a href="category-electronics.html">Electronics</a></li>
+                        <li><a href="#">Laptops</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@techstore.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Tech Street, CA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechStore. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
